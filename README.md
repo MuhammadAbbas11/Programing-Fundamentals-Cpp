@@ -1,130 +1,25 @@
-```markdown
-# C++ Programming Fundamentals
+# C++ Arrays & Strings Practice Programs
 
-A collection of beginner-friendly C++ programs covering programming fundamentals, loops, pointers, calculations, and console patterns.
+A collection of beginner-friendly C++ programs demonstrating arrays, string manipulation, and iteration using `for`, `while`, and `do-while` loops.
 
-![C++](https://img.shields.io/badge/language-C%2B%2B-blue)
-![License](https://img.shields.io/badge/license-No%20license-lightgrey)
+## Files Included
 
-## About
+| File | Description |
+| :--- | :--- |
+| `01_string_manipulation.cpp` | Demonstrates `.append()`, `.find()`, and `.substr()` on a string array element. |
+| `02_array_for_loop.cpp` | Iterates through a string array using a `for` loop. |
+| `03_array_while_loop_inclusive.cpp` | Iterates through a string array using a `while (i <= 2)` condition. |
+| `04_array_while_loop_strict.cpp` | Iterates through a string array using a `while (i < 3)` condition. |
+| `05_array_do_while_loop.cpp` | Iterates through a string array using a `do-while` loop. |
+| `06_even_odd_array.cpp` | Checks whether each integer in an array is even or odd. |
+| `07_print_int_array.cpp` | Prints elements of an integer array using a `for` loop. |
+| `08_access_array_elements.cpp` | Accesses and prints individual array elements directly by index. |
 
-This repository contains practical C++ examples for learning core programming concepts, including:
+## How to Compile and Run
 
-- `for`, `while`, and `do-while` loops
-- Multiplication tables and cumulative sums
-- Star and diamond patterns
-- Pointers and swapping values
-- Arithmetic calculations
-- Quadratic equations
-- Switch statements
-- Console input and output
-
-## Repository Structure
-
-```text
-Hello-World/
-├── 01-simple-loops/
-├── 02-tables-and-sum/
-├── 03-triangles-and-pyramids/
-├── Arithmetic CALCULATOR
-├── CPP cout
-├── For loop
-├── While loop
-├── Do While loop
-├── DO while loop
-├── Switch of Grades
-├── Quadratic equation
-├── POINTER.cpp
-└── pointer and swapping examples
-```
-
-## Prerequisites
-
-Install a C++ compiler such as:
-
-- **GCC/G++** on Linux or macOS
-- **MinGW** or **MSVC** on Windows
-- **VS Code** with a C++ extension
-
-Check whether G++ is available:
+Using `g++`:
 
 ```bash
-g++ --version
-```
-
-## Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/MuhammadAbbas11/Hello-World.git
-cd Hello-World
-```
-
-## Compilation and Execution
-
-Compile a source file:
-
-```bash
-g++ "POINTER.cpp" -o pointer
-```
-
-Run the compiled program:
-
-```bash
-./pointer
-```
-
-On Windows, you may run:
-
-```bash
-pointer.exe
-```
-
-You can compile one of the organized loop examples with:
-
-```bash
-g++ 01-simple-loops/01_for_loop.cpp -o for-loop
-./for-loop
-```
-
-> Replace the filename and output name with the program you want to run.
-
-## Learning Topics
-
-| Topic | Examples |
-|---|---|
-| Loops | For, while, and do-while loops |
-| Tables | Multiplication-table programs |
-| Patterns | Triangles, rectangles, pyramids, diamonds, and hourglasses |
-| Pointers | Pointer declaration, usage, and value swapping |
-| Conditions | Grade selection using switch statements |
-| Mathematics | Arithmetic calculator and quadratic equation |
-
-## Contributing
-
-Contributions are welcome:
-
-1. Fork the repository.
-2. Create a new branch:
-   ```bash
-   git checkout -b feature/new-example
-   ```
-3. Add or improve a C++ example.
-4. Commit and push your changes.
-5. Open a pull request.
-
-## Author
-
-**Muhammad Abbas**
-
-- GitHub: [@MuhammadAbbas11](https://github.com/MuhammadAbbas11)
-
-## License
-
-No license has been specified for this repository. Consider adding a license if you intend others to use or distribute this project.
-
-## Repository
-
-<https://github.com/MuhammadAbbas11/Hello-World>
+g++ 01_string_manipulation.cpp -o program
+./program
 ```
